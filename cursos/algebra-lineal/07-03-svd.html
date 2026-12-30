@@ -484,7 +484,7 @@ window.Quarto = {
 <section id="aplicación-software-e-imágenes" class="level2">
 <h2 class="anchored" data-anchor-id="aplicación-software-e-imágenes">Aplicación: software e imágenes</h2>
 <p>Una imagen en escala de grises se representa por una matriz. Conservar los primeros <span class="math inline">\(k\)</span> valores singulares produce una aproximación de rango bajo y permite explorar compresión; la calidad y el almacenamiento dependen de la representación elegida.</p>
-<div id="3f7d4710" class="cell" data-execution_count="1">
+<div id="69aa1b39" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.array([[<span class="fl">3.</span>, <span class="fl">0.</span>], [<span class="fl">0.</span>, <span class="fl">1.</span>]])</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>U, s, Vt <span class="op">=</span> np.linalg.svd(A, full_matrices<span class="op">=</span><span class="va">False</span>)</span>
